@@ -44,7 +44,7 @@ Building scalable web applications, AI-powered platforms, real-time systems, and
 # 💼 Professional Experience
 
 ## 🟢 Full Stack Engineer — PropFTX
-📍 Bangalore | 🗓 Sep 2024 – Present
+📍 Bangalore | 🗓 Sep 2025 – Present
 
 ### Key Contributions
 - ⚡ Built high-performance data aggregation systems using **Node.js & AWS Lambda**
@@ -62,7 +62,7 @@ Building scalable web applications, AI-powered platforms, real-time systems, and
 ---
 
 ## 🟣 Full Stack Web Developer — Web3Today
-📍 Hyderabad | 🗓 Jun 2024 – Sep 2024
+📍 Hyderabad | 🗓 Jun 2025 – Sep 2025
 
 ### Key Contributions
 - 🌐 Built scalable React.js applications with crypto wallet integrations
